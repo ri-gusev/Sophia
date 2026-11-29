@@ -1,0 +1,8 @@
+/node_modules/
+/work/
+/debug.log
+/output/*
+!/output/sophia-promo.mp4
+!/output/sophia-map-lesson-preview.mp4
+!/output/sophia-promo-v3.mp4
+!/output/sophia-promo-v3-poster.jpg
